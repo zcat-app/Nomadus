@@ -1,0 +1,61 @@
+html, body { height: 100%; margin: 0; }
+#map { position: absolute; inset: 0; }
+.saved-pin-marker {
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.saved-pin-marker::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: -13px;
+  bottom: 4px;
+  border: 2px solid var(--pin-surface);
+  border-radius: 50% 50% 50% 4px;
+  background: var(--pin);
+  box-shadow: 0 1px 5px #0006;
+  transform: rotate(-45deg);
+}
+.saved-pin-marker::after {
+  content: "";
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  left: -3.5px;
+  bottom: 14px;
+  border-radius: 50%;
+  background: var(--pin-ink);
+}
+.location-pin::before { background: var(--location-pin); }
+#readout-backdrop {
+  position: absolute;
+  z-index: 2;
+  border-radius: 6px;
+  backdrop-filter: blur(2px);
+  pointer-events: none;
+}
+#pin-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--crosshair-ink);
+  border-radius: 50%;
+  background: var(--pin-surface);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1;
+}
+#pin-center::before, #pin-center::after {
+  content: "";
+  position: absolute;
+  background: var(--crosshair-ink);
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+#pin-center::before { width: 16px; height: 2px; }
+#pin-center::after { width: 2px; height: 16px; }

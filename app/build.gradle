@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application' version '9.1.1'
+}
+
+android {
+    namespace 'io.github.zcat_app.nomadus'
+    compileSdk 37
+    enableKotlin = false
+
+    defaultConfig {
+        applicationId 'io.github.zcat_app.nomadus'
+        minSdk 26
+        targetSdk 37
+        versionCode 1
+        versionName '0.1'
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix '.debug'
+        }
+    }
+
+    // Expose the map renderer and its licenses at the asset root.
+    sourceSets.main.assets.srcDirs += "src/main/vendor"
+}
