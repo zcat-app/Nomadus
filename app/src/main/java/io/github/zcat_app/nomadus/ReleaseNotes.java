@@ -24,7 +24,7 @@ final class ReleaseNotes {
 
     static List<ReleaseNotes> bundled(String version, long build) {
         return history(version, build,
-            new ReleaseNotes("0.1", 1, null,
+            new ReleaseNotes("0.1.0", 1, null,
                 tr("Continue reading your last article from the Library."),
                 tr("Filter saved items by library category."),
                 tr("Organize bookmarks into your own collections."),

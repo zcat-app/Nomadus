@@ -1,0 +1,1 @@
+First public release. Connect to your NOMAD library, search across sources, save bookmarks in collections, and download articles and videos for offline use.

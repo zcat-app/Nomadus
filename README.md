@@ -52,3 +52,11 @@ Run the host checks with Bash from the repository root.
 ```sh
 for check in app/checks/*.sh; do bash "$check" || exit 1; done
 ```
+
+## License
+
+Nomadus is free software. You can redistribute it and modify it under the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License or, at your option, any later version (`GPL-3.0-or-later`).
+
+Nomadus is distributed without any warranty, including the implied warranties of merchantability and fitness for a particular purpose.
+
+The bundled map libraries retain their own licenses and notices. See [MapLibre](app/src/main/vendor/maplibre-LICENSE.txt), [PMTiles](app/src/main/vendor/pmtiles-LICENSE.txt) and [fflate](app/src/main/vendor/fflate-LICENSE.txt).

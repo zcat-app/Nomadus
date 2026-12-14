@@ -1,0 +1,13 @@
+Nomadus is an unofficial Android reader made by fans for the Project N.O.M.A.D. community. It is independent of the project team and has no official endorsement.
+
+Connect to a NOMAD server on your local network. The library depends on the sources installed on that server.
+
+• Search your library or focus on a single section.
+• Read Wikipedia articles, browse books and guides, and resume where you left off.
+• Download articles and videos before leaving Wi-Fi.
+• Explore maps and bookmark places.
+• Compare medicine labels by topic.
+• Organize bookmarks into collections and transfer them between devices.
+• Choose from three themes and eleven interface languages.
+
+Bookmarks alone do not include offline copies. Export your bookmarks before uninstalling. Downloads and reading history stay on the original device and are removed when you uninstall.

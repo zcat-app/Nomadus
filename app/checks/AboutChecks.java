@@ -12,18 +12,18 @@ public final class AboutChecks {
         check(AboutLinks.available(true, true), "validated internet");
         check(AboutLinks.PROJECT.equals("https://github.com/zcat-app/Nomadus"), "confirmed project");
         check(AboutLinks.CONTACT.equals("https://bsky.app/profile/zcat-app.bsky.social"), "confirmed contact");
-        String version = "0.1";
+        String version = "0.1.0";
         ReaderText.select("en");
         List<ReleaseNotes> installed = ReleaseNotes.bundled(version, 1);
         check(installed.size() == 1, "only the reviewed build");
         ReleaseNotes first = installed.get(0);
-        check(first.title().equals("Version 0.1 · Build\u00a01"), "installed title");
+        check(first.title().equals("Version 0.1.0 · Build\u00a01"), "installed title");
         check(first.date == null, "no invented release date");
         check(first.changes.length == 4, "four reviewed changes");
         check(first.changes[0].startsWith("Continue reading"), "English notes");
         ReaderText.select("cs");
         ReleaseNotes czech = ReleaseNotes.bundled(version, 1).get(0);
-        check(czech.title().equals("Verze 0.1 · Sestavení\u00a01"), "Czech title");
+        check(czech.title().equals("Verze 0.1.0 · Sestavení\u00a01"), "Czech title");
         check(czech.changes.length == first.changes.length, "same releases in both languages");
         for (int i = 0; i < first.changes.length; i++)
             check(!czech.changes[i].equals(first.changes[i]) && !czech.changes[i].isEmpty(), "Czech note " + i);
